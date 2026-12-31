@@ -73,30 +73,4 @@ h2 em { color:#f08491; font-style:normal; }
 .forever-note { color:#bf8c9b; font-size:9px; letter-spacing:.25em; text-transform:uppercase; margin:14px 0 0; opacity:.8; }
 .scene:not(.is-active) .letter-card > *, .scene:not(.is-active) .love-wrap > *, .scene:not(.is-active) .final-content { animation:none; opacity:0; }
 .replay { border:0; background:transparent; color:#c4919c; margin-top:30px; font-size:11px; letter-spacing:.08em; }
-
-/* Luminous daybreak palette */
-:root { --ink:#432634; --muted:#805866; --rose:#d95d78; --deep:#fff8f4; --plum:#f1d5dc; --gold:#b9824f; }
-html,body { background:var(--deep); color:var(--ink); }
-.experience { background:radial-gradient(circle at 50% 25%,#fffdf9 0%,#fff1ed 38%,#f8dfe6 72%,#efd3e1 100%); }
-.grain { opacity:.07; }
-.orb-one { background:#f7b8c5; box-shadow:0 0 100px #f7b8c5; }
-.orb-two { background:#d8c1ed; box-shadow:0 0 100px #d8c1ed; }
-h1 { color:#572b3d; text-shadow:0 12px 50px #d9547430; }
-.scene-letter { background:#fff8f0b8; }
-.curtain { background:linear-gradient(90deg,#f3dce6,#eab6c6 48%,#f9e8df 100%); box-shadow:inset -15px 0 45px #b9798b35; }
-.letter-card,.love-wrap { border-color:#d98b9b55; background:linear-gradient(145deg,#fffdf8db,#fff1f1c9); box-shadow:0 30px 90px #a45b7530,inset 0 1px #ffffff; }
-.body-copy { color:#694956; }
-.body-copy.soft { color:#a16c79; }
-.scene-love { background:linear-gradient(110deg,#fff8f0e8,#f5dce9ed); }
-.proposal-button { background:#fffaf5c9; border-color:#d7708966; box-shadow:0 14px 40px #9c557333; }
-.proposal-button small { color:#9b6575; }
-.scene-final { background:radial-gradient(circle at 50% 46%,#fffdf8 0%,#ffe9ed 38%,#e6d7f0 100%); }
-.scene-final:after { background:radial-gradient(ellipse at 50% 100%,#ef9aa940,transparent 55%); }
-.final-glow { background:#e98aa950; }
-.giant-heart { color:#e86d87; opacity:.13; }
-.star { color:#c78e50; text-shadow:0 0 16px #e3ae70; }
-.closing { color:#7d4257; }
-.final-verse { color:#91536b; }
-.forever-note { color:#9b687b; }
-.replay { color:#a86d7e; }
 @media (max-width:600px) { .scene { padding:25px 18px; } .script { font-size:25px; transform:rotate(-7deg) translateX(-50px); } .script.right { transform:rotate(-5deg) translate(76px,-4px); } .eyebrow { margin-bottom:20px; } h1 { font-size:30vw; margin-bottom:28px; } h2 { font-size:56px; } .letter-card,.love-wrap,.final-content { padding:12px; } .large { font-size:20px; } .scene-love { align-items:start; padding-top:12vh; } }
