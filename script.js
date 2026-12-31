@@ -1,13 +1,13 @@
 const scenes = ['opening', 'letter', 'love', 'final'];
 const hearts = document.getElementById('hearts');
 
-for (let i = 0; i < 18; i += 1) {
+for (let i = 0; i < 42; i += 1) {
   const heart = document.createElement('span');
   heart.className = 'particle';
-  heart.textContent = i % 3 === 0 ? '✦' : '♥';
+  heart.textContent = i % 5 === 0 ? '✦' : (i % 7 === 0 ? '♡' : '♥');
   heart.style.left = `${Math.random() * 100}%`;
-  heart.style.setProperty('--size', `${8 + Math.random() * 15}px`);
-  heart.style.setProperty('--duration', `${10 + Math.random() * 12}s`);
+  heart.style.setProperty('--size', `${7 + Math.random() * 17}px`);
+  heart.style.setProperty('--duration', `${9 + Math.random() * 15}s`);
   heart.style.setProperty('--delay', `${Math.random() * -18}s`);
   heart.style.setProperty('--drift', `${-60 + Math.random() * 120}px`);
   hearts.appendChild(heart);
