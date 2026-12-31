@@ -72,5 +72,20 @@ h2 em { color:#f08491; font-style:normal; }
 .final-verse { color:#e7b5b5; font:italic 19px/1.35 'Cormorant Garamond',serif; margin:19px 0 0; opacity:.9; }
 .forever-note { color:#bf8c9b; font-size:9px; letter-spacing:.25em; text-transform:uppercase; margin:14px 0 0; opacity:.8; }
 .scene:not(.is-active) .letter-card > *, .scene:not(.is-active) .love-wrap > *, .scene:not(.is-active) .final-content { animation:none; opacity:0; }
+.heritage-motif { position:relative; z-index:2; display:flex; align-items:center; justify-content:center; gap:9px; margin:0 auto 20px; color:#f0c88f; font:600 11px/1 'DM Sans',sans-serif; letter-spacing:.14em; text-transform:uppercase; opacity:.78; }
+.heritage-motif span:first-child,.heritage-motif span:last-child { color:#ed9b79; font-family:'Cormorant Garamond',serif; font-size:21px; letter-spacing:0; text-transform:none; }
+.heritage-motif i { width:23px; height:1px; background:linear-gradient(90deg,transparent,#f0c88f,transparent); }
+.letter-card .heritage-motif { margin-top:-2px; }
+.love-wrap .heritage-motif { justify-content:flex-start; margin:0 0 25px; }
+.final-motif { margin-top:0; margin-bottom:17px; }
+.couple-outline { position:absolute; left:50%; top:50%; width:min(410px,75vw); transform:translate(-50%,-51%); opacity:.16; pointer-events:none; filter:drop-shadow(0 0 14px #f0b17a); }
+.couple-outline svg { display:block; width:100%; overflow:visible; }
+.couple-outline .draw { fill:none; stroke:#f2c990; stroke-width:1.25; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:500; stroke-dashoffset:500; }
+.scene-final.is-active .couple-outline .draw { animation:draw-couple 2.6s .35s forwards ease-out; }
+@keyframes draw-couple { to { stroke-dashoffset:0; } }
+.couple-outline .garland { stroke:#ee8d8d; stroke-width:1; }
+.couple-outline .spark { stroke:#f5d59d; stroke-width:1; }
+.scene-final.is-active .couple-outline { animation:couple-breathe 4s 2.7s ease-in-out infinite; }
+@keyframes couple-breathe { 0%,100% { transform:translate(-50%,-51%) scale(1); opacity:.14; } 50% { transform:translate(-50%,-51%) scale(1.035); opacity:.25; } }
 .replay { border:0; background:transparent; color:#c4919c; margin-top:30px; font-size:11px; letter-spacing:.08em; }
 @media (max-width:600px) { .scene { padding:25px 18px; } .script { font-size:25px; transform:rotate(-7deg) translateX(-50px); } .script.right { transform:rotate(-5deg) translate(76px,-4px); } .eyebrow { margin-bottom:20px; } h1 { font-size:30vw; margin-bottom:28px; } h2 { font-size:56px; } .letter-card,.love-wrap,.final-content { padding:12px; } .large { font-size:20px; } .scene-love { align-items:start; padding-top:12vh; } }
