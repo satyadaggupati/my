@@ -89,3 +89,12 @@ h2 em { color:#f08491; font-style:normal; }
 @keyframes couple-breathe { 0%,100% { transform:translate(-50%,-51%) scale(1); opacity:.14; } 50% { transform:translate(-50%,-51%) scale(1.035); opacity:.25; } }
 .replay { border:0; background:transparent; color:#c4919c; margin-top:30px; font-size:11px; letter-spacing:.08em; }
 @media (max-width:600px) { .scene { padding:25px 18px; } .script { font-size:25px; transform:rotate(-7deg) translateX(-50px); } .script.right { transform:rotate(-5deg) translate(76px,-4px); } .eyebrow { margin-bottom:20px; } h1 { font-size:30vw; margin-bottom:28px; } h2 { font-size:56px; } .letter-card,.love-wrap,.final-content { padding:12px; } .large { font-size:20px; } .scene-love { align-items:start; padding-top:12vh; } }
+.heritage-motif { display:none !important; }
+.couple-outline { width:min(450px,82vw); opacity:.2; filter:drop-shadow(0 0 14px #f0b17a); }
+.couple-outline .draw { stroke-dasharray:900; stroke-dashoffset:900; }
+.couple-outline .hair { stroke:#ee9a91; stroke-width:2; }
+.couple-outline .face { fill:#f5cda5; opacity:.65; stroke:#f2c990; stroke-width:1; }
+.couple-outline .embrace { stroke:#f29b9d; stroke-width:2; }
+.couple-outline .kiss-heart { fill:#ef7f92; stroke:#f7c58f; stroke-width:1; opacity:.9; transform-origin:center; }
+.couple-caption { color:#f1c88c; font:italic 22px 'Cormorant Garamond',serif; text-align:center; letter-spacing:.04em; text-shadow:0 2px 14px #160912; }
+.couple-caption span { color:#ed7e91; font-size:18px; display:inline-block; animation:heart-glint 1.7s ease-in-out infinite; }
