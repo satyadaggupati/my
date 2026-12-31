@@ -26,18 +26,18 @@ document.getElementById('beginButton').addEventListener('click', () => showScene
 document.getElementById('heartButton').addEventListener('click', () => showScene('love'));
 document.getElementById('proposalButton').addEventListener('click', () => {
   showScene('final');
-  for (let i = 0; i < 10; i += 1) {
+  for (let i = 0; i < 24; i += 1) {
     setTimeout(() => {
       const heart = document.createElement('span');
       heart.className = 'particle';
-      heart.textContent = '♥';
-      heart.style.left = `${35 + Math.random() * 30}%`;
-      heart.style.setProperty('--size', `${14 + Math.random() * 16}px`);
+      heart.textContent = i % 4 === 0 ? '✦' : '♥';
+      heart.style.left = `${20 + Math.random() * 60}%`;
+      heart.style.setProperty('--size', `${10 + Math.random() * 20}px`);
       heart.style.setProperty('--duration', `${4 + Math.random() * 3}s`);
       heart.style.setProperty('--delay', '0s');
       heart.style.setProperty('--drift', `${-120 + Math.random() * 240}px`);
       hearts.appendChild(heart);
-    }, i * 120);
+    }, i * 90);
   }
 });
 document.getElementById('replayButton').addEventListener('click', () => showScene('opening'));
